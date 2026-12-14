@@ -1,32 +1,110 @@
-.body_backgorund {
-    background-image: url("https://i.postimg.cc/63cjmfvH/bg1.jpg");
-    background-position: center;
-    background-size: cover;
-  }
-  body{
-    cursor: pointer;
-  }
-  h1
-  {
-      color: red; 
-      font-size: 40px;
-  }
-  #myCanvas
-  {
-      border-width:10px;
-      background-color: white; 
-      border-style:ridge;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-  button {
-    background-color: #4CAF50;
-    border: none;
-    color: white;
-    padding: 10px 42px;
-    font-size: 16px;
-  }
+body {
+  background: #000000;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
 
-  input
-  {
-    margin-right: 20px;
-  }
+canvas {
+  display: block;
+}
+
+#replayBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.caption {
+  position: absolute;
+  bottom: 24px;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  font-family: sans-serif;
+  letter-spacing: 3px;
+}
+
+
+/* MESSAGE CARD SECTION */
+
+html, body {
+  overflow-x: hidden;
+  overflow-y: auto !important;
+}
+
+#letterReveal {
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #050505;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+#letterReveal .letter-card {
+  width: min(520px, 90%);
+  box-sizing: border-box;
+  background: #fffdf9;
+  color: #443b38;
+  padding: 48px 38px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 15px 60px rgba(255,255,255,0.12);
+
+  opacity: 0;
+  transform: translateY(70px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+#letterReveal.show .letter-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#letterReveal .letter-small {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b18d86;
+  margin-bottom: 22px;
+}
+
+#letterReveal h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+#letterReveal .letter-message {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.9;
+  white-space: pre-line;
+}
+
+#letterReveal .letter-sign {
+  margin-top: 35px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #b18d86;
+}
+
+
+#letterReveal .letter-card {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
